@@ -1,0 +1,16 @@
+[
+  {
+    "claim_id": "C001",
+    "status": "Pending",
+    "reason": "Documents under verification",
+    "amount": "₹50,000",
+    "expected_time": "5 days"
+  },
+  {
+    "claim_id": "C002",
+    "status": "Approved",
+    "reason": "All checks completed",
+    "amount": "₹1,20,000",
+    "expected_time": "2 days"
+  }
+]
